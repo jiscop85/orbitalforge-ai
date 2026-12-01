@@ -1,8 +1,8 @@
 # OrbitalForge research program
 
-Validated work units: **206**
+Validated work units: **207**
 Rejected/rolled-back candidates: **117**
-Model usage recorded: **647,487 input / 140,777 output tokens**
+Model usage recorded: **649,493 input / 141,304 output tokens**
 
 ## Active
 
@@ -14,6 +14,6 @@ Model usage recorded: **647,487 input / 140,777 output tokens**
 
 ## Latest autonomous event
 
-- `satellite-rover-intelligence/T01` — Created deterministic terrain simulator with typed data model, validation invariants, and reproducibility guarantees.
+- `satellite-rover-intelligence/T01` — Created deterministic terrain simulator with typed data model, validation invariants, and obstacle generation.
 
-Last updated: 2026-11-30T22:33:28.680136+00:00
+Last updated: 2026-12-01T11:49:14.625671+00:00
