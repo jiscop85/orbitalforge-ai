@@ -1,8 +1,8 @@
 # OrbitalForge research program
 
 Validated work units: **208**
-Rejected/rolled-back candidates: **120**
-Model usage recorded: **657,595 input / 142,519 output tokens**
+Rejected/rolled-back candidates: **121**
+Model usage recorded: **659,635 input / 142,741 output tokens**
 
 ## Active
 
@@ -20,4 +20,4 @@ Model usage recorded: **657,595 input / 142,519 output tokens**
 
 > Unapproved third-party import 'src' in /home/runner/work/orbitalforge-ai/orbitalforge-ai/projects/active/satellite-rover-intelligence/tests/test_terrain.py
 
-Last updated: 2026-12-04T17:57:19.793430+00:00
+Last updated: 2026-12-05T00:56:52.329519+00:00
