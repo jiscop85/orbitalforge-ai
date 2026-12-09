@@ -1,8 +1,8 @@
 # OrbitalForge research program
 
 Validated work units: **213**
-Rejected/rolled-back candidates: **127**
-Model usage recorded: **681,993 input / 146,666 output tokens**
+Rejected/rolled-back candidates: **128**
+Model usage recorded: **683,999 input / 146,882 output tokens**
 
 ## Active
 
@@ -14,6 +14,10 @@ Model usage recorded: **681,993 input / 146,666 output tokens**
 
 ## Latest autonomous event
 
-- `satellite-rover-intelligence/T01` — Created deterministic terrain simulator with typed data model, validation invariants, and reproducibility guarantees.
+- `satellite-rover-intelligence/T01` — candidate work rejected and rolled back
 
-Last updated: 2026-12-09T05:44:01.401665+00:00
+## Latest gate/audit note
+
+> Unapproved third-party import 'src' in /home/runner/work/orbitalforge-ai/orbitalforge-ai/projects/active/satellite-rover-intelligence/tests/test_terrain.py
+
+Last updated: 2026-12-09T20:56:17.086696+00:00
