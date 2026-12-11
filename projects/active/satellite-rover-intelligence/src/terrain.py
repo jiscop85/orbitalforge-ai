@@ -28,11 +28,12 @@ class TerrainCube:
 
 
 def simulate_terrain(size: int, seed: int) -> TerrainCube:
-    if size <= 0:
-        raise ValueError("size must be positive")
+    if size < 2:
+        raise ValueError("size must be >= 2")
     rng = np.random.default_rng(seed)
-    elev = rng.random((size, size))
-    bands = rng.random((size, size, 4))
+    elev = rng.random((size, size)) * 100.0
+    n_bands = 4
+    bands = rng.random((size, size, n_bands))
     mask = np.ones((size, size))
     traversable = np.ones((size, size))
     n_obs = max(1, size // 8)
